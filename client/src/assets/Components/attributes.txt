@@ -1,0 +1,18 @@
+users{
+    user_id -- primary key
+    username
+    email
+    password
+}
+
+posts{
+    id,
+    title,
+    description
+    img
+    date
+    uid -- foreign key
+    cat
+
+}
+

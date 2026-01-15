@@ -1,0 +1,24 @@
+/* Footer styles */
+.footer {
+    display: flex;
+    justify-content: center; /* Centers content horizontally */
+    align-items: center; /* Centers content vertically */
+    height: 60px; /* Adjust height as needed */
+    background-color: #3498db; /* Blue background color */
+    color: white; /* White text color */
+    font-size: 16px;
+    font-weight: bold;
+    position: fixed;
+    bottom: 0; /* Fixes footer at the bottom of the page */
+    width: 100%; /* Ensures the footer spans the full width */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow on top of the footer */
+    z-index: 1000; /* Ensures the footer stays above other elements */
+}
+
+/* Optional: Responsive adjustments for small screens */
+@media (max-width: 768px) {
+    .footer {
+        font-size: 14px; /* Slightly smaller text on smaller screens */
+        height: 50px; /* Slightly smaller footer height */
+    }
+}

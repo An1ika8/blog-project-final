@@ -1,0 +1,173 @@
+/* Global Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Main Container */
+  .add {
+    display: flex;
+    gap: 50px;  /* Increased gap for more space between left & right sections */
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+  }
+  
+  /* Left Side (Content) */
+  .content3 {
+    flex: 2.5;  /* Gives more space to the content */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  /* Input & Textarea */
+  .content3 input,
+  .content3 textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: 0.3s;
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.05);
+  }
+  
+  .content3 input {
+    height: 50px;
+  }
+  
+  .content3 textarea {
+    height: 430px;
+    resize: none;
+  }
+  
+  .content3 input:focus,
+  .content3 textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0px 0px 8px rgba(0, 123, 255, 0.3);
+  }
+  
+  /* Right Side (Menu) */
+  .menu2 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  /* Sidebar Box Styling */
+  .item2, .item {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+  }
+  
+  .item2:hover, .item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Headings */
+  .item h1, .item2 h1 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  /* Radio Buttons */
+  .item input {
+    margin-right: 10px; /* Space between radio button and label */
+  }
+  
+  /* Label styling */
+  .item label {
+    display: flex;
+    align-items: center; /* Align radio button and label in center vertically */
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    
+  }
+  .upload{
+    width: 50%;
+  }
+  
+  label {
+    margin-right: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  label:hover {
+    color: #007bff;
+  }
+  
+  /* Buttons */
+  .buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+  }
+  
+  .buttons button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  
+  .buttons button:hover {
+    background: linear-gradient(135deg, #0056b3, #004499);
+    transform: scale(1.05);
+  }
+  
+  /* File Upload */
+  input[type="file"] {
+    display: none;
+  }
+  
+  input[type="file"] + label {
+    display: block;
+    margin-top: 10px;
+    padding: 12px;
+    background: #28a745;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  input[type="file"] + label:hover {
+    background: #218838;
+    transform: scale(1.05);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 900px) {
+    .add {
+      flex-direction: column;
+      padding: 20px;
+      gap: 30px;  /* Adjust gap for mobile */
+    }
+    .content2, .menu2 {
+      width: 100%;
+    }
+  }
+  

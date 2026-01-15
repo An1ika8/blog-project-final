@@ -1,0 +1,78 @@
+.container {
+    width: 1024px;
+    margin: 0 auto;
+    padding: 5px 0;
+    display: flex;
+    justify-content: space-between; /* Space between logo and links */
+    align-items: center; /* Centers vertically */
+}
+
+.logo {
+    display: flex;
+    justify-content: center; /* Centers the logo horizontally */
+    flex: 1; /* Ensures the logo takes up space to center */
+}
+
+.img {
+    width: 100px; /* Size of the logo */
+}
+
+.links {
+    display: flex;
+    gap: 20px; /* Space between items */
+    justify-content: center; /* Centers the links horizontally */
+    align-items: center; /* Centers vertically */
+    flex: 2; /* Makes sure links take the rest of the available space */
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.link:hover {
+    color: #3498db; /* Blue color on hover */
+}
+
+.name {
+    cursor: pointer; /* Makes the name clickable */
+    margin-left: 10px; /* Adds spacing to the left of the name */
+}
+
+.write {
+    background-color: #3498db; /* Blue background */
+    padding: 10px 20px;
+    border-radius: 5px; /* Rounded corners */
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.write a {
+    text-decoration: none;
+    color: white; /* White text */
+    font-size: 16px;
+}
+
+.logout {
+    background-color: #f1071b; /* Blue background */
+    padding: 10px 20px;
+    border-radius: 5px; /* Rounded corners */
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.logout a {
+    text-decoration: none;
+    color: white; /* White text */
+    font-size: 16px;
+}
+
+.write:hover {
+    background-color: #217dbb; /* Darker blue on hover */
+    transform: scale(1.05); /* Slight scaling effect on hover */
+}

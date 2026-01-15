@@ -1,0 +1,176 @@
+/* Container */
+.container {
+    width: 1024px;
+    margin: 0 auto;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+    width: 100%;
+    /* Ensure it takes full width */
+}
+
+/* Home section */
+.home {
+    width: 100%;
+    padding: 4px;
+    display: flex;
+    justify-content: center; /* Centers content horizontally */
+    gap: 40px; /* Adjusts the gap between child elements inside .home */
+}
+
+/* Posts container */
+.posts {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    /* Reduced gap between posts */
+    align-items: center;
+    /* Centers the posts horizontally */
+}
+
+/* Individual post container */
+.post2 {
+    display: flex;
+    gap: 30px;
+    /* Reduced gap between image and content */
+    width: 100%;
+    max-width: 1024px;
+    /* Ensures posts don't exceed container width */
+    justify-content: center;
+    /* Centers each post horizontally */
+    align-items: center;
+    /* Centers the content vertically */
+    flex-wrap: wrap;
+    /* Allows wrapping for responsiveness */
+    border: 2px solid #ddd;  /* Add border around each post */
+    border-radius: 8px;      /* Rounded corners */
+    background-color: #fff;  /* White background */
+    padding: 20px;           /* Padding around content */
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+    transition: transform 0.3s ease; /* Transition for hover effect */
+}
+
+/* Hover effect for each post */
+.post2:hover {
+    transform: translateY(-10px); /* Slight lifting effect on hover */
+}
+
+/* Alternating Image Layout */
+.post2:nth-child(odd) {
+    flex-direction: row; /* Image on the left */
+}
+
+.post2:nth-child(even) {
+    flex-direction: row-reverse; /* Image on the right */
+}
+
+/* Image section */
+.img3 {
+    flex: 2;
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    position: relative;
+    overflow: hidden; /* Ensure images do not overflow */
+}
+
+.img3::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: rgba(52, 152, 219, 0.7); /* Blue overlay with transparency */
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -2; /* Ensures it's above the main image */
+}
+
+.img3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensure image covers the area */
+    z-index: 0; /* Keeps the main image below the overlay */
+}
+
+/* Content section */
+.content2 {
+    flex: 3;
+    max-width: 550px; /* Controls content size */
+    text-align: left; /* Aligns content to the left */
+}
+
+/* Title styling */
+.title {
+    text-decoration: none; /* Removes underline */
+    color: black; /* Default text color */
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+/* "Read more" button styling */
+.read-more {
+    display: inline-block;
+    padding: 6px 10px;
+    color: #007bff;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    border: 2px solid #0056b3;
+    border-radius: 5px;
+    text-decoration: none; /* Removes underline */
+    transition: background 0.3s ease-in-out;
+    width: 20%;
+}
+
+/* Hover effect for read more button */
+.read-more:hover {
+    background-color: #8db7e4; /* Darker blue on hover */
+}
+
+/* General button styling */
+.button {
+    background-color: #3498db; /* Blue background */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    width: 40%;
+}
+
+/* Button hover effect */
+.button:hover {
+    background-color: #2980b9; /* Darker blue on hover */
+}
+
+/* Focus effect for buttons */
+.button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.7);
+}
+
+/* Media Query for Responsive Design */
+@media (max-width: 768px) {
+    .post2 {
+        flex-direction: column; /* Stack posts vertically on smaller screens */
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .img3 {
+        max-width: 100%;
+        height: auto; /* Adjust the height to be responsive */
+    }
+
+    .content2 {
+        max-width: 100%;
+    }
+
+    .read-more, .button {
+        width: 80%; /* Make buttons take up more width on smaller screens */
+    }
+}
